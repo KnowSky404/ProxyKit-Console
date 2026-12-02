@@ -35,7 +35,7 @@ afterEach(cleanup);
 it('searches, filters, previews, copies and generates user-selected policy', async () => {
   const user = userEvent.setup();
   render(<App provider={provider} />);
-  await screen.findByText('27 resources · 34 files');
+  await screen.findByText('28 resources · 35 files');
   await user.click(screen.getByRole('button', { name: /^Quantumult X$/ }));
   await user.type(screen.getByRole('searchbox'), 'wise');
   await user.click(
@@ -70,7 +70,7 @@ it('searches, filters, previews, copies and generates user-selected policy', asy
 it('shows binary download without a text preview', async () => {
   const user = userEvent.setup();
   render(<App provider={provider} />);
-  await screen.findByText('27 resources · 34 files');
+  await screen.findByText('28 resources · 35 files');
   await user.selectOptions(
     screen.getByLabelText('Category'),
     'Binary Rule Set',
@@ -117,7 +117,7 @@ it('reports preview failure and retries', async () => {
       }}
     />,
   );
-  await screen.findByText('27 resources · 34 files');
+  await screen.findByText('28 resources · 35 files');
   await user.click(
     screen.getAllByRole('button', { name: 'View Sidestore details' })[0],
   );
@@ -134,7 +134,7 @@ it('copies from a card without fetching a preview, and aborts preview on close',
     return new Promise(() => {});
   });
   render(<App provider={{ ...provider, getResource }} />);
-  await screen.findByText('27 resources · 34 files');
+  await screen.findByText('28 resources · 35 files');
   const card = screen.getByRole('article', {
     name: 'Sidestore · Loon · Plugin',
   });
@@ -153,16 +153,21 @@ it('copies from a card without fetching a preview, and aborts preview on close',
 });
 
 it('falls back to the file icon when an image is missing or no icon is mapped', () => {
-  const { container, rerender } = render(
-    <ResourceIcon resource={resources[0]} />,
-  );
+  const sidestore = resources.find(
+    (r) => r.path === 'loon/plugins/sidestore.plugin',
+  )!;
+  const coolapk = resources.find(
+    (r) => r.path === 'loon/plugins/coolapk.plugin',
+  )!;
+  const { container } = render(<ResourceIcon resource={sidestore} />);
   const image = container.querySelector('img')!;
   expect(image).toHaveAttribute('src', '/icons/sidestore.svg');
   fireEvent.error(image);
   expect(container.querySelector('img')).toBeNull();
   expect(container.querySelector('svg')).not.toBeNull();
-  rerender(<ResourceIcon resource={{ ...resources[0], icon: undefined }} />);
-  expect(container.querySelector('svg')).not.toBeNull();
+  const { container: fallback } = render(<ResourceIcon resource={coolapk} />);
+  expect(fallback.querySelector('img')).toBeNull();
+  expect(fallback.querySelector('svg')).not.toBeNull();
 });
 
 it('shows one sing-box card per rule and copies/opens the selected real format', async () => {
@@ -172,7 +177,7 @@ it('shows one sing-box card per rule and copies/opens the selected real format',
     content: id.endsWith('.srs') ? null : 'Test-only JSON preview',
   }));
   render(<App provider={{ ...provider, getResource }} />);
-  await screen.findByText('27 resources · 34 files');
+  await screen.findByText('28 resources · 35 files');
   await user.click(screen.getByRole('button', { name: /^sing-box$/ }));
   expect(screen.getByText('7 resources · 14 files · sing-box')).toBeVisible();
   expect(

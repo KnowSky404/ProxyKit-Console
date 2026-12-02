@@ -122,7 +122,7 @@ it('supports optional reviewed icon IDs, rejects image URLs and ships every mapp
 it('groups only matching sing-box file stems, defaults to JSON and preserves real variants', () => {
   const resources = parseCatalog(catalog).resources;
   const groups = groupResources(resources);
-  expect(groups).toHaveLength(27);
+  expect(groups).toHaveLength(28);
   expect(
     groups.filter((group) => group[0].platform === 'sing-box'),
   ).toHaveLength(7);

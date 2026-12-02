@@ -1,8 +1,23 @@
 {
   "schemaVersion": 1,
-  "revision": "82453da88cd30e8c5ec23995b115cdd4ec581106",
-  "updatedAt": "2026-11-06T03:49:35Z",
+  "revision": "38dbafb60b8ec39e3b44371546a8787dda088175",
+  "updatedAt": "2026-12-02T09:28:20Z",
   "resources": [
+    {
+      "id": "loon/plugins/coolapk.plugin",
+      "name": "Coolapk",
+      "description": "Loon plugin from ProxyKit. Review the upstream README for compatibility and usage limits.",
+      "platform": "Loon",
+      "category": "Plugin",
+      "format": "plugin",
+      "providerId": "github-public",
+      "repository": "KnowSky404/ProxyKit",
+      "path": "loon/plugins/coolapk.plugin",
+      "url": "https://raw.githubusercontent.com/KnowSky404/ProxyKit/main/loon/plugins/coolapk.plugin",
+      "revision": "38dbafb60b8ec39e3b44371546a8787dda088175",
+      "updatedAt": "2026-12-02T09:28:20Z",
+      "size": 2113
+    },
     {
       "id": "loon/plugins/sidestore.plugin",
       "name": "Sidestore",
@@ -15,8 +30,8 @@
       "repository": "KnowSky404/ProxyKit",
       "path": "loon/plugins/sidestore.plugin",
       "url": "https://raw.githubusercontent.com/KnowSky404/ProxyKit/main/loon/plugins/sidestore.plugin",
-      "revision": "82453da88cd30e8c5ec23995b115cdd4ec581106",
-      "updatedAt": "2026-11-06T03:49:35Z",
+      "revision": "38dbafb60b8ec39e3b44371546a8787dda088175",
+      "updatedAt": "2026-12-02T09:28:20Z",
       "size": 928
     },
     {
@@ -31,8 +46,8 @@
       "repository": "KnowSky404/ProxyKit",
       "path": "loon/plugins/youtube-enhance.plugin",
       "url": "https://raw.githubusercontent.com/KnowSky404/ProxyKit/main/loon/plugins/youtube-enhance.plugin",
-      "revision": "82453da88cd30e8c5ec23995b115cdd4ec581106",
-      "updatedAt": "2026-11-06T03:49:35Z",
+      "revision": "38dbafb60b8ec39e3b44371546a8787dda088175",
+      "updatedAt": "2026-12-02T09:28:20Z",
       "size": 2616
     },
     {
@@ -47,8 +62,8 @@
       "repository": "KnowSky404/ProxyKit",
       "path": "loon/plugins/youtube.plugin",
       "url": "https://raw.githubusercontent.com/KnowSky404/ProxyKit/main/loon/plugins/youtube.plugin",
-      "revision": "82453da88cd30e8c5ec23995b115cdd4ec581106",
-      "updatedAt": "2026-11-06T03:49:35Z",
+      "revision": "38dbafb60b8ec39e3b44371546a8787dda088175",
+      "updatedAt": "2026-12-02T09:28:20Z",
       "size": 1751
     },
     {
@@ -63,8 +78,8 @@
       "repository": "KnowSky404/ProxyKit",
       "path": "loon/rules/binance.list",
       "url": "https://raw.githubusercontent.com/KnowSky404/ProxyKit/main/loon/rules/binance.list",
-      "revision": "82453da88cd30e8c5ec23995b115cdd4ec581106",
-      "updatedAt": "2026-11-06T03:49:35Z",
+      "revision": "38dbafb60b8ec39e3b44371546a8787dda088175",
+      "updatedAt": "2026-12-02T09:28:20Z",
       "size": 1452
     },
     {
@@ -79,8 +94,8 @@
       "repository": "KnowSky404/ProxyKit",
       "path": "loon/rules/bitget-wallet.list",
       "url": "https://raw.githubusercontent.com/KnowSky404/ProxyKit/main/loon/rules/bitget-wallet.list",
-      "revision": "82453da88cd30e8c5ec23995b115cdd4ec581106",
-      "updatedAt": "2026-11-06T03:49:35Z",
+      "revision": "38dbafb60b8ec39e3b44371546a8787dda088175",
+      "updatedAt": "2026-12-02T09:28:20Z",
       "size": 2435
     },
     {
@@ -95,8 +110,8 @@
       "repository": "KnowSky404/ProxyKit",
       "path": "loon/rules/bybit.list",
       "url": "https://raw.githubusercontent.com/KnowSky404/ProxyKit/main/loon/rules/bybit.list",
-      "revision": "82453da88cd30e8c5ec23995b115cdd4ec581106",
-      "updatedAt": "2026-11-06T03:49:35Z",
+      "revision": "38dbafb60b8ec39e3b44371546a8787dda088175",
+      "updatedAt": "2026-12-02T09:28:20Z",
       "size": 1615
     },
     {
@@ -111,8 +126,8 @@
       "repository": "KnowSky404/ProxyKit",
       "path": "loon/rules/telegram.list",
       "url": "https://raw.githubusercontent.com/KnowSky404/ProxyKit/main/loon/rules/telegram.list",
-      "revision": "82453da88cd30e8c5ec23995b115cdd4ec581106",
-      "updatedAt": "2026-11-06T03:49:35Z",
+      "revision": "38dbafb60b8ec39e3b44371546a8787dda088175",
+      "updatedAt": "2026-12-02T09:28:20Z",
       "size": 1851
     },
     {
@@ -127,8 +142,8 @@
       "repository": "KnowSky404/ProxyKit",
       "path": "loon/rules/ur.list",
       "url": "https://raw.githubusercontent.com/KnowSky404/ProxyKit/main/loon/rules/ur.list",
-      "revision": "82453da88cd30e8c5ec23995b115cdd4ec581106",
-      "updatedAt": "2026-11-06T03:49:35Z",
+      "revision": "38dbafb60b8ec39e3b44371546a8787dda088175",
+      "updatedAt": "2026-12-02T09:28:20Z",
       "size": 1219
     },
     {
@@ -143,8 +158,8 @@
       "repository": "KnowSky404/ProxyKit",
       "path": "loon/rules/wechat.list",
       "url": "https://raw.githubusercontent.com/KnowSky404/ProxyKit/main/loon/rules/wechat.list",
-      "revision": "82453da88cd30e8c5ec23995b115cdd4ec581106",
-      "updatedAt": "2026-11-06T03:49:35Z",
+      "revision": "38dbafb60b8ec39e3b44371546a8787dda088175",
+      "updatedAt": "2026-12-02T09:28:20Z",
       "size": 2603
     },
     {
@@ -159,8 +174,8 @@
       "repository": "KnowSky404/ProxyKit",
       "path": "loon/rules/wise.list",
       "url": "https://raw.githubusercontent.com/KnowSky404/ProxyKit/main/loon/rules/wise.list",
-      "revision": "82453da88cd30e8c5ec23995b115cdd4ec581106",
-      "updatedAt": "2026-11-06T03:49:35Z",
+      "revision": "38dbafb60b8ec39e3b44371546a8787dda088175",
+      "updatedAt": "2026-12-02T09:28:20Z",
       "size": 711
     },
     {
@@ -175,8 +190,8 @@
       "repository": "KnowSky404/ProxyKit",
       "path": "loon/scripts/youtube.request.js",
       "url": "https://raw.githubusercontent.com/KnowSky404/ProxyKit/main/loon/scripts/youtube.request.js",
-      "revision": "82453da88cd30e8c5ec23995b115cdd4ec581106",
-      "updatedAt": "2026-11-06T03:49:35Z",
+      "revision": "38dbafb60b8ec39e3b44371546a8787dda088175",
+      "updatedAt": "2026-12-02T09:28:20Z",
       "size": 10266
     },
     {
@@ -191,8 +206,8 @@
       "repository": "KnowSky404/ProxyKit",
       "path": "loon/scripts/youtube/request.js",
       "url": "https://raw.githubusercontent.com/KnowSky404/ProxyKit/main/loon/scripts/youtube/request.js",
-      "revision": "82453da88cd30e8c5ec23995b115cdd4ec581106",
-      "updatedAt": "2026-11-06T03:49:35Z",
+      "revision": "38dbafb60b8ec39e3b44371546a8787dda088175",
+      "updatedAt": "2026-12-02T09:28:20Z",
       "size": 1575
     },
     {
@@ -207,8 +222,8 @@
       "repository": "KnowSky404/ProxyKit",
       "path": "loon/scripts/youtube/response.js",
       "url": "https://raw.githubusercontent.com/KnowSky404/ProxyKit/main/loon/scripts/youtube/response.js",
-      "revision": "82453da88cd30e8c5ec23995b115cdd4ec581106",
-      "updatedAt": "2026-11-06T03:49:35Z",
+      "revision": "38dbafb60b8ec39e3b44371546a8787dda088175",
+      "updatedAt": "2026-12-02T09:28:20Z",
       "size": 11885
     },
     {
@@ -223,8 +238,8 @@
       "repository": "KnowSky404/ProxyKit",
       "path": "quantumultx/filters/binance.list",
       "url": "https://raw.githubusercontent.com/KnowSky404/ProxyKit/main/quantumultx/filters/binance.list",
-      "revision": "82453da88cd30e8c5ec23995b115cdd4ec581106",
-      "updatedAt": "2026-11-06T03:49:35Z",
+      "revision": "38dbafb60b8ec39e3b44371546a8787dda088175",
+      "updatedAt": "2026-12-02T09:28:20Z",
       "size": 1422
     },
     {
@@ -239,8 +254,8 @@
       "repository": "KnowSky404/ProxyKit",
       "path": "quantumultx/filters/bitget-wallet.list",
       "url": "https://raw.githubusercontent.com/KnowSky404/ProxyKit/main/quantumultx/filters/bitget-wallet.list",
-      "revision": "82453da88cd30e8c5ec23995b115cdd4ec581106",
-      "updatedAt": "2026-11-06T03:49:35Z",
+      "revision": "38dbafb60b8ec39e3b44371546a8787dda088175",
+      "updatedAt": "2026-12-02T09:28:20Z",
       "size": 2319
     },
     {
@@ -255,8 +270,8 @@
       "repository": "KnowSky404/ProxyKit",
       "path": "quantumultx/filters/bybit.list",
       "url": "https://raw.githubusercontent.com/KnowSky404/ProxyKit/main/quantumultx/filters/bybit.list",
-      "revision": "82453da88cd30e8c5ec23995b115cdd4ec581106",
-      "updatedAt": "2026-11-06T03:49:35Z",
+      "revision": "38dbafb60b8ec39e3b44371546a8787dda088175",
+      "updatedAt": "2026-12-02T09:28:20Z",
       "size": 1549
     },
     {
@@ -271,8 +286,8 @@
       "repository": "KnowSky404/ProxyKit",
       "path": "quantumultx/filters/telegram.list",
       "url": "https://raw.githubusercontent.com/KnowSky404/ProxyKit/main/quantumultx/filters/telegram.list",
-      "revision": "82453da88cd30e8c5ec23995b115cdd4ec581106",
-      "updatedAt": "2026-11-06T03:49:35Z",
+      "revision": "38dbafb60b8ec39e3b44371546a8787dda088175",
+      "updatedAt": "2026-12-02T09:28:20Z",
       "size": 1837
     },
     {
@@ -287,8 +302,8 @@
       "repository": "KnowSky404/ProxyKit",
       "path": "quantumultx/filters/ur.list",
       "url": "https://raw.githubusercontent.com/KnowSky404/ProxyKit/main/quantumultx/filters/ur.list",
-      "revision": "82453da88cd30e8c5ec23995b115cdd4ec581106",
-      "updatedAt": "2026-11-06T03:49:35Z",
+      "revision": "38dbafb60b8ec39e3b44371546a8787dda088175",
+      "updatedAt": "2026-12-02T09:28:20Z",
       "size": 1169
     },
     {
@@ -303,8 +318,8 @@
       "repository": "KnowSky404/ProxyKit",
       "path": "quantumultx/filters/wechat.list",
       "url": "https://raw.githubusercontent.com/KnowSky404/ProxyKit/main/quantumultx/filters/wechat.list",
-      "revision": "82453da88cd30e8c5ec23995b115cdd4ec581106",
-      "updatedAt": "2026-11-06T03:49:35Z",
+      "revision": "38dbafb60b8ec39e3b44371546a8787dda088175",
+      "updatedAt": "2026-12-02T09:28:20Z",
       "size": 2639
     },
     {
@@ -319,8 +334,8 @@
       "repository": "KnowSky404/ProxyKit",
       "path": "quantumultx/filters/wise.list",
       "url": "https://raw.githubusercontent.com/KnowSky404/ProxyKit/main/quantumultx/filters/wise.list",
-      "revision": "82453da88cd30e8c5ec23995b115cdd4ec581106",
-      "updatedAt": "2026-11-06T03:49:35Z",
+      "revision": "38dbafb60b8ec39e3b44371546a8787dda088175",
+      "updatedAt": "2026-12-02T09:28:20Z",
       "size": 695
     },
     {
@@ -335,8 +350,8 @@
       "repository": "KnowSky404/ProxyKit",
       "path": "sing-box/rules/binance.json",
       "url": "https://raw.githubusercontent.com/KnowSky404/ProxyKit/main/sing-box/rules/binance.json",
-      "revision": "82453da88cd30e8c5ec23995b115cdd4ec581106",
-      "updatedAt": "2026-11-06T03:49:35Z",
+      "revision": "38dbafb60b8ec39e3b44371546a8787dda088175",
+      "updatedAt": "2026-12-02T09:28:20Z",
       "size": 1016
     },
     {
@@ -351,8 +366,8 @@
       "repository": "KnowSky404/ProxyKit",
       "path": "sing-box/rules/binance.srs",
       "url": "https://raw.githubusercontent.com/KnowSky404/ProxyKit/main/sing-box/rules/binance.srs",
-      "revision": "82453da88cd30e8c5ec23995b115cdd4ec581106",
-      "updatedAt": "2026-11-06T03:49:35Z",
+      "revision": "38dbafb60b8ec39e3b44371546a8787dda088175",
+      "updatedAt": "2026-12-02T09:28:20Z",
       "size": 378
     },
     {
@@ -367,8 +382,8 @@
       "repository": "KnowSky404/ProxyKit",
       "path": "sing-box/rules/bitget-wallet.json",
       "url": "https://raw.githubusercontent.com/KnowSky404/ProxyKit/main/sing-box/rules/bitget-wallet.json",
-      "revision": "82453da88cd30e8c5ec23995b115cdd4ec581106",
-      "updatedAt": "2026-11-06T03:49:35Z",
+      "revision": "38dbafb60b8ec39e3b44371546a8787dda088175",
+      "updatedAt": "2026-12-02T09:28:20Z",
       "size": 790
     },
     {
@@ -383,8 +398,8 @@
       "repository": "KnowSky404/ProxyKit",
       "path": "sing-box/rules/bitget-wallet.srs",
       "url": "https://raw.githubusercontent.com/KnowSky404/ProxyKit/main/sing-box/rules/bitget-wallet.srs",
-      "revision": "82453da88cd30e8c5ec23995b115cdd4ec581106",
-      "updatedAt": "2026-11-06T03:49:35Z",
+      "revision": "38dbafb60b8ec39e3b44371546a8787dda088175",
+      "updatedAt": "2026-12-02T09:28:20Z",
       "size": 359
     },
     {
@@ -399,8 +414,8 @@
       "repository": "KnowSky404/ProxyKit",
       "path": "sing-box/rules/bybit.json",
       "url": "https://raw.githubusercontent.com/KnowSky404/ProxyKit/main/sing-box/rules/bybit.json",
-      "revision": "82453da88cd30e8c5ec23995b115cdd4ec581106",
-      "updatedAt": "2026-11-06T03:49:35Z",
+      "revision": "38dbafb60b8ec39e3b44371546a8787dda088175",
+      "updatedAt": "2026-12-02T09:28:20Z",
       "size": 557
     },
     {
@@ -415,8 +430,8 @@
       "repository": "KnowSky404/ProxyKit",
       "path": "sing-box/rules/bybit.srs",
       "url": "https://raw.githubusercontent.com/KnowSky404/ProxyKit/main/sing-box/rules/bybit.srs",
-      "revision": "82453da88cd30e8c5ec23995b115cdd4ec581106",
-      "updatedAt": "2026-11-06T03:49:35Z",
+      "revision": "38dbafb60b8ec39e3b44371546a8787dda088175",
+      "updatedAt": "2026-12-02T09:28:20Z",
       "size": 257
     },
     {
@@ -431,8 +446,8 @@
       "repository": "KnowSky404/ProxyKit",
       "path": "sing-box/rules/telegram.json",
       "url": "https://raw.githubusercontent.com/KnowSky404/ProxyKit/main/sing-box/rules/telegram.json",
-      "revision": "82453da88cd30e8c5ec23995b115cdd4ec581106",
-      "updatedAt": "2026-11-06T03:49:35Z",
+      "revision": "38dbafb60b8ec39e3b44371546a8787dda088175",
+      "updatedAt": "2026-12-02T09:28:20Z",
       "size": 644
     },
     {
@@ -447,8 +462,8 @@
       "repository": "KnowSky404/ProxyKit",
       "path": "sing-box/rules/telegram.srs",
       "url": "https://raw.githubusercontent.com/KnowSky404/ProxyKit/main/sing-box/rules/telegram.srs",
-      "revision": "82453da88cd30e8c5ec23995b115cdd4ec581106",
-      "updatedAt": "2026-11-06T03:49:35Z",
+      "revision": "38dbafb60b8ec39e3b44371546a8787dda088175",
+      "updatedAt": "2026-12-02T09:28:20Z",
       "size": 221
     },
     {
@@ -463,8 +478,8 @@
       "repository": "KnowSky404/ProxyKit",
       "path": "sing-box/rules/ur.json",
       "url": "https://raw.githubusercontent.com/KnowSky404/ProxyKit/main/sing-box/rules/ur.json",
-      "revision": "82453da88cd30e8c5ec23995b115cdd4ec581106",
-      "updatedAt": "2026-11-06T03:49:35Z",
+      "revision": "38dbafb60b8ec39e3b44371546a8787dda088175",
+      "updatedAt": "2026-12-02T09:28:20Z",
       "size": 227
     },
     {
@@ -479,8 +494,8 @@
       "repository": "KnowSky404/ProxyKit",
       "path": "sing-box/rules/ur.srs",
       "url": "https://raw.githubusercontent.com/KnowSky404/ProxyKit/main/sing-box/rules/ur.srs",
-      "revision": "82453da88cd30e8c5ec23995b115cdd4ec581106",
-      "updatedAt": "2026-11-06T03:49:35Z",
+      "revision": "38dbafb60b8ec39e3b44371546a8787dda088175",
+      "updatedAt": "2026-12-02T09:28:20Z",
       "size": 109
     },
     {
@@ -495,8 +510,8 @@
       "repository": "KnowSky404/ProxyKit",
       "path": "sing-box/rules/wechat.json",
       "url": "https://raw.githubusercontent.com/KnowSky404/ProxyKit/main/sing-box/rules/wechat.json",
-      "revision": "82453da88cd30e8c5ec23995b115cdd4ec581106",
-      "updatedAt": "2026-11-06T03:49:35Z",
+      "revision": "38dbafb60b8ec39e3b44371546a8787dda088175",
+      "updatedAt": "2026-12-02T09:28:20Z",
       "size": 942
     },
     {
@@ -511,8 +526,8 @@
       "repository": "KnowSky404/ProxyKit",
       "path": "sing-box/rules/wechat.srs",
       "url": "https://raw.githubusercontent.com/KnowSky404/ProxyKit/main/sing-box/rules/wechat.srs",
-      "revision": "82453da88cd30e8c5ec23995b115cdd4ec581106",
-      "updatedAt": "2026-11-06T03:49:35Z",
+      "revision": "38dbafb60b8ec39e3b44371546a8787dda088175",
+      "updatedAt": "2026-12-02T09:28:20Z",
       "size": 352
     },
     {
@@ -527,8 +542,8 @@
       "repository": "KnowSky404/ProxyKit",
       "path": "sing-box/rules/wise.json",
       "url": "https://raw.githubusercontent.com/KnowSky404/ProxyKit/main/sing-box/rules/wise.json",
-      "revision": "82453da88cd30e8c5ec23995b115cdd4ec581106",
-      "updatedAt": "2026-11-06T03:49:35Z",
+      "revision": "38dbafb60b8ec39e3b44371546a8787dda088175",
+      "updatedAt": "2026-12-02T09:28:20Z",
       "size": 101
     },
     {
@@ -543,8 +558,8 @@
       "repository": "KnowSky404/ProxyKit",
       "path": "sing-box/rules/wise.srs",
       "url": "https://raw.githubusercontent.com/KnowSky404/ProxyKit/main/sing-box/rules/wise.srs",
-      "revision": "82453da88cd30e8c5ec23995b115cdd4ec581106",
-      "updatedAt": "2026-11-06T03:49:35Z",
+      "revision": "38dbafb60b8ec39e3b44371546a8787dda088175",
+      "updatedAt": "2026-12-02T09:28:20Z",
       "size": 41
     }
   ]

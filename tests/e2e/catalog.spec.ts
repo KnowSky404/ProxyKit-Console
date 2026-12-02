@@ -10,13 +10,13 @@ test('real catalog, filtering, binary handling, theme and private boundary', asy
   await expect(
     page.getByRole('heading', { name: 'Public resources' }),
   ).toBeVisible();
-  await expect(page.getByText('27 resources · 34 files')).toBeVisible();
+  await expect(page.getByText('28 resources · 35 files')).toBeVisible();
   await page
-    .getByRole('button', { name: 'View Sidestore details' })
+    .getByRole('button', { name: 'View Coolapk details' })
     .first()
     .click();
   await expect(page.getByLabel('Original file content')).toContainText(
-    '#!name',
+    '#!name=酷安',
   );
   await page.getByRole('button', { name: 'Close details' }).click();
   await page.getByRole('button', { name: 'sing-box', exact: true }).click();
