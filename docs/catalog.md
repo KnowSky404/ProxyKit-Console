@@ -23,3 +23,5 @@ Catalog schemaVersion=1；校验唯一 ID、来源、路径、URL、格式、平
 测试覆盖真实 catalog、自造的不可信路径/URL、篡改元数据、重复资源、空目录、分类及过滤；Fixture 只在 tests 中使用。构建/页面加载不执行 gh，不使用 GitHub Token。
 
 同步脚本还通过 `src/config/resource-icons.ts` 的受审查映射，为已识别资源生成可选 `icon` 标识。仅允许共享类型中的本地图标 ID；新资源未映射时不写入该字段，UI 使用默认文件图标。不会抓取插件中的远程图片地址；更改映射后重新同步并校验。2026-11-11 本次同步到 `82453da88cd30e8c5ec23995b115cdd4ec581106`，仍为 34 条，资源路径与 URL 未变；上游 WeChat 的 Loon/QX 文件大小分别从 1657/1597 更新为 2603/2639 字节。
+
+2026-12-02 同步到 `38dbafb60b8ec39e3b44371546a8787dda088175`，新增 `loon/plugins/coolapk.plugin`，目录增至 35 项。
