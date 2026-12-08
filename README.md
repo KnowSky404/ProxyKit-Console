@@ -45,9 +45,9 @@ TypeScript 固定 6.0.3，因为当前 typescript-eslint 尚不支持 TS 7。按
 
 ## 开发工作流
 
-所有功能迭代、问题修复、文档及配置维护都必须在独立任务分支的 **worktree** 中完成。每次推送（包括修复推送）及创建 PR 前，先本地 `/review`（CLI：`codex review --base <target-ref>`），修复发现的问题并完成检查；后续修改或 rebase 后须重新 review。随后推送分支并提交 PR。
+所有功能迭代、问题修复、文档及配置维护都必须在独立任务分支的 **worktree** 中完成。每次推送（包括修复推送）及创建 PR 前，按[开发约束](AGENTS.md#git-prs-and-documentation)完成本地独立审查、修复并验证；后续修改或 rebase 后须重新 review。随后推送分支并提交 PR。
 
-等待 CI 及自动触发的 Codex review，解决问题后使用 **rebase merge** 合并，并删除本任务的远端/本地分支及干净的 worktree。禁止手动触发 Codex 机器人；CI 完成并检查 PR 审查活动后仍未自动触发时，直接按其余合并条件处理。此流程已授权任务分支推送、PR、合并及合并后清理；详细门禁与异常处理见 [开发约束](AGENTS.md#git-prs-and-documentation)。
+按[开发约束](AGENTS.md#git-prs-and-documentation)核对 CI 和当前 HEAD 的审查，解决问题后使用 **rebase merge** 合并，再清理本任务的分支和 worktree。
 
 ## 部署
 
